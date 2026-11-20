@@ -4,11 +4,15 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+**2027!**
+- Joseph James, **Nafise Sadat Moosavi**, Chenghua Lin. Pairwise Evaluation at Scale: Comparison Structure and the Plateau Effect. In Proceedings of the 2027 Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027).
+- Valeria Pastorino, **Nafise Sadat Moosavi**. NewsFrame Atlas: Expert Annotations and Lexical Triggers in Multi-Topic News Headlines. In Proceedings of the 2027 Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027).
+  
 **2026**
-- Joe Stacey, Hadas Orgad, Kentaro Inui, Benjamin Heinzerling, **Nafise Sadat Moosavi**. [Hidden Failures in Robustness: Why Supervised Uncertainty Quantification Needs Better Evaluation](https://arxiv.org/abs/2604.11662). The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026).
-- Mohammadamin Shafiei, Hamidreza Saffari, **Nafise Sadat Moosavi**. [Directional Drift in Arithmetic Reasoning: How Comparative Cues Steer LLM Predictions](https://arxiv.org/abs/2506.03923). Findings of EMNLP 2026.
-- Ian W Kennedy, **Nafise Sadat Moosavi**. [Initialisation Determines the Basin: Efficient Codebook Optimisation for Extreme LLM Quantization](https://arxiv.org/abs/2604.08118). The 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing (AACL-IJCNLP 2026).
--  Yiqi Liu, Flavjo Tomori, **Nafise Sadat Moosavi**, Steffen Eger, Chenghua Lin. Feedback as an Interface: Controlling Form and Detail in LLM Translation Refinement. Findings of AACL-IJCNLP 2026.
+- Joe Stacey, Hadas Orgad, Kentaro Inui, Benjamin Heinzerling, **Nafise Sadat Moosavi**. [A Robust Evaluation of Probe Robustness: Lessons for Reliable OOD Uncertainty Quantification](https://aclanthology.org/2026.emnlp-main.2343/). In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), pages 53221–53249, Budapest, Hungary. 
+- Mohammadamin Shafiei, Hamidreza Saffari, **Nafise Sadat Moosavi**. [Directional Drift in Arithmetic Reasoning: How Comparative Cues Steer LLM Predictions](https://aclanthology.org/2026.findings-emnlp.1989/). In Findings of the Association for Computational Linguistics: EMNLP 2026, pages 42392–42406, Budapest, Hungary. 
+- Ian W Kennedy, **Nafise Sadat Moosavi**. [Initialisation Determines the Basin: Efficient Codebook Optimisation for Extreme LLM Quantization](https://aclanthology.org/2026.aacl-long.90/). In Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers), pages 1966–1981, Hengqin, China.
+-  Yiqi Liu, Flavjo Tomori, **Nafise Sadat Moosavi**, Steffen Eger, Chenghua Lin. [Feedback as an Interface: Controlling Form and Detail in LLM Translation Refinement](https://aclanthology.org/2026.findings-aacl.61/). In Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026, pages 1204–1221, Hengqin, China. 
 - Jasivan Alex Sivakumar, **Nafise Sadat Moosavi**. Decoding Path Recovery in Number Generation: Shifting to Intermediate Layers and Top-k Ranks. The 19th International Conference on Natural Language Generation (INLG 2026).
 - Yiqi Liu, Kun Zhao, Chenghua Lin, **Nafise Sadat Moosavi**. Rate-Resolved Text Evaluation with Masked Diffusion Language Models. The 19th International Conference on Natural Language Generation (INLG 2026).
 - Valeria Pastorino, **Nafise Sadat Moosavi**. [Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries](https://aclanthology.org/2026.starsem-conference.25/). In Proceedings of the 15th Joint Conference on Lexical and Computational Semantics (*SEM 2026).
