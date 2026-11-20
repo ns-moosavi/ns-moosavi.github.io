@@ -16,10 +16,7 @@ author_profile: true
 
 <h2>Current PhD Students</h2>
 <ul>
-  <li>
-    <a href="https://jasivan.github.io/" target="_blank" rel="noopener"><strong>Jasivan Sivakumar</strong></a><br>
-    <em>End-to-End Arithmetic Reasoning in NLP</em>
-  </li>
+
 
   <li>
     <strong>Hend TM Elghazaly</strong><br>
@@ -82,6 +79,10 @@ author_profile: true
     <a href="https://huiyinxue.github.io/" target="_blank" rel="noopener"><strong>Huiyin Xue</strong></a><br>
     <em> Exploring Efficient Methods for Transformer-based Foundation Language Models </em><br>
     (co-supervised with Nikos Aletras; postdoc at UKP@MBZUAI)
+  </li>
+    <li>
+    <a href="https://jasivan.github.io/" target="_blank" rel="noopener"><strong>Jasivan Sivakumar</strong></a><br>
+    <em>Numerical Reasoning in General-Purpose Language Models: Understanding, Representation, and Generation</em>
   </li>
 </ul>
 
