@@ -31,7 +31,7 @@ Funded Research Projects
   **Funder:** EPSRC (UKRI) | **Role:** Lead PI (University of Sheffield) | **Duration:** February 2027 – January 2029  
   **Collaboration:** Cardiff University | **Project partners:** NVIDIA, NetMind.AI
 
-  - **Evidence-based Rigour Indicator at Scale**  
+- **Evidence-based Rigour Indicator at Scale**  
   **Funder:** UKRI Metascience Programme | **Role:** PI (University of Sheffield) | **Duration:** September 2026 – August 2027  
   **Collaborating institutions:** University of Manchester, University of Bath, Open University, University of Strathclyde, IIT Delhi, and Jisc
     
@@ -42,9 +42,22 @@ Funded Research Projects
 
 PhD Opportunities (Rare Sightings Only)
 ------
-**Please note:** Any funded PhD opportunities will be explicitly advertised here if they become available. I genuinely appreciate the time and effort prospective students put into their emails, especially those who take the time to familiarise themselves with my research and tailor their enquiries accordingly. However, given the overwhelming number of emails academics receive, I regret that I am unable to respond to individual enquiries about funding or unadvertised positions. Please do not interpret a lack of response as a reflection of your qualifications or the quality of your email. Thank you for your understanding.
 
-If you have secured your own funding or are applying for an external scholarship and are interested in working on these or related research topics, please feel free to get in touch with a brief description of your research interests and funding arrangements.
+**Please note:** Any funded PhD opportunities will be explicitly advertised here if they become available. I genuinely appreciate the time and effort prospective students put into their emails, particularly those who take the time to familiarise themselves with my research and tailor their enquiries accordingly.
+
+However, given the volume of emails I receive, I am unable to respond to individual enquiries about funding or unadvertised positions. If no funded positions are advertised here, it means that I currently have none available. Please do not interpret a lack of response as a reflection of your qualifications or the quality of your email.
+
+If you have secured your own funding or are applying for an external scholarship and are interested in working on topics aligned with my research, please feel free to get in touch with a brief description of your research interests and funding arrangements.
+
+
+Research Internships (Even Rarer Sightings)
+------
+
+I generally do not have the capacity to supervise research interns. An exception may be possible if you are specifically interested in working with one of my current PhD students on a well-defined research topic closely aligned with their ongoing work. If this is the case, please explain the research connection and what you would like to work on in your email.
+
+I appreciate thoughtful and well-informed enquiries, and I am sorry that I cannot respond to all of them individually. However, generic internship requests, or enquiries that do not take the above information into account, should not expect a response.
+
+Thank you for taking the time to read this before getting in touch.
 
 <h2>Academic Service</h2>
 
