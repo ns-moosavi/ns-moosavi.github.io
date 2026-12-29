@@ -14,7 +14,7 @@ redirect_from:
 
 
 
-I am a Lecturer (~Assistant Professor) in [Natural Language Processing](https://www.sheffield.ac.uk/dcs/research/groups/natural-language-processing) at the Computer Science Department of the University of Sheffield.
+I am a Senior Lecturer (~Associate Professor) in [Natural Language Processing](https://www.sheffield.ac.uk/dcs/research/groups/natural-language-processing) at the Computer Science Department of the University of Sheffield.
 Before joining the University of Sheffield, I was a postdoctoral researcher working with Prof. Iryna Gurevych at [the UKP Lab](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp) at the Technical University of Darmstadt. I got my PhD degree from Heidelberg University where I was supervised by Prof. Michael Strube. I have studied at Alzahra University and the Sharif University of Technology in Tehran for my BSc and MSc in computer science. 
 
 
@@ -27,13 +27,18 @@ I am particularly interested in understanding how models learn, represent, and r
 
 Funded Research Projects
 ------
-- **Geometric Representations of Uncertainty for Foundation Models**  
-  **Funder:** Royal Society | **Role:** PI (University of Sheffield) | **Duration:** March 2025 – March 2028  
-  **Collaboration:** RIKEN, Japan
+- **Learning to Compute in Explainable Units: Model-native Primitives for Causally Transparent AI**  
+  **Funder:** EPSRC (UKRI) | **Role:** Lead PI (University of Sheffield) | **Duration:** February 2027 – January 2029  
+  **Collaboration:** Cardiff University | **Project partners:** NVIDIA, NetMind.AI
 
-- **Evidence-based Rigour Indicator at Scale**  
+  - **Evidence-based Rigour Indicator at Scale**  
   **Funder:** UKRI Metascience Programme | **Role:** PI (University of Sheffield) | **Duration:** September 2026 – August 2027  
   **Collaborating institutions:** University of Manchester, University of Bath, Open University, University of Strathclyde, IIT Delhi, and Jisc
+    
+- **Geometric Representations of Uncertainty for Foundation Models**  
+  **Funder:** Royal Society | **Role:** PI (University of Sheffield) | **Duration:** August 2025 – August 2028  
+  **Collaboration:** RIKEN, Japan
+
 
 PhD Opportunities (Rare Sightings Only)
 ------
