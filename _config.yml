@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr. Nafise Sadat Moosavi"
 title_separator          : "-"
 name                     : &name "Dr. Nafise Sadat Moosavi"
-description              : &description "Lecturer in Natural Language Processing"
+description              : &description "Senior Lecturer in Natural Language Processing"
 url                      : https://ns-moosavi.github.io 
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ns-moosavi.github.io"
